@@ -1,0 +1,123 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fff;
+  color:#1B4332;
+}
+
+/* topo */
+.topo{
+  text-align:center;
+  padding:25px;
+  background:#1B4332;
+  color:white;
+}
+
+/* banner tela cheia */
+.banner{
+  height:90vh;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-align:center;
+}
+
+.overlay{
+  background:rgba(0,0,0,.5);
+  padding:40px;
+  border-radius:10px;
+}
+
+.overlay h2{
+  font-size:3rem;
+}
+
+/* seções estilo Alura */
+.secao{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+  padding:80px 10%;
+}
+
+.secao img{
+  width:50%;
+  border-radius:20px;
+}
+
+.texto{
+  width:50%;
+}
+
+.texto h2{
+  font-size:2.2rem;
+  margin-bottom:15px;
+}
+
+/* alternar lados */
+.imagem-direita{
+  flex-direction:row-reverse;
+}
+
+/* números */
+.numeros{
+  background:#1B4332;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  color:#1B4332;
+  padding:30px;
+  border-radius:15px;
+  width:200px;
+}
+
+.card h3{
+  font-size:2rem;
+}
+
+/* footer */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#0f2e22;
+  color:white;
+}
+
+/* mobile */
+@media(max-width:768px){
+
+  .secao{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .secao img,
+  .texto{
+    width:100%;
+  }
+
+  .overlay h2{
+    font-size:2rem;
+  }
+}
